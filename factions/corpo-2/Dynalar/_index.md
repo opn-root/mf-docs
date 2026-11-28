@@ -2,13 +2,12 @@
 title: Dynalar
 order: 0.46
 aliases:
-  - path: corpo/navigation-corp/Dynalar
-    moved: "2026-09-08T00:21:42Z"
+  - { path: corpo/navigation-corp/Dynalar, moved: "2026-09-08T00:21:42Z" }
 ---
 
 ### Корпорация «Dynalar Technologies»  -- компания-производитель имплантов.
 
-[image:./Dynalar-2.webp::::279px::319px:318px:left]
+[image:./Dynalar-2.webp:::0:279px::319px:318px:left]
 
 
 

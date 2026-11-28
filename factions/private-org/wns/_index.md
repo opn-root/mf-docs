@@ -2,15 +2,13 @@
 title: WNS
 order: 0.8
 aliases:
-  - path: private-org/navigation-org/wns
-    moved: "2026-09-09T23:58:02Z"
-  - path: private-org/ncmc/wns
-    moved: "2026-09-09T23:58:08Z"
+  - { path: private-org/navigation-org/wns, moved: "2026-09-09T23:58:02Z" }
+  - { path: private-org/ncmc/wns, moved: "2026-09-09T23:58:08Z" }
 ---
 
 ### Медиаконцерн «WNS», полное название (англ. World News Service) - всемирный медиаконцерн, один из крупнейших в мире конгломератов новостного и развлекательного профиля.
 
-[image:./wns.webp::::318px::319px:318px:left]
+[image:./wns.webp:::0:318px::319px:318px:left]
 
 ***"Мы не просто смотрим на мир. Мы его формируем"***
 

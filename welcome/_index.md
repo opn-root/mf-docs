@@ -15,7 +15,7 @@ aliases:
 
 - Прочитайте раздел [Правила](./rules/_index.md).
 - Изучите [Лор Сервера](./lore/_index.md) и разделы фракций.
-- Обязательно подключитесь к нашему [Discord](https://discord.gg/mainframe), оставьте заявку и пройдите процедуру [Whitelist](./how-to-start.md).
+- Обязательно подключитесь к нашему [Discord](https://discord.gg/mainframe), оставьте [заявку](https://landing.mainframenetwork.com/) и пройдите процедуру [Whitelist](./how-to-start.md).
 
 
 
@@ -24,7 +24,7 @@ aliases:
 - [Правила](./rules/_index.md) - обязательны к прочтению.
 - [Лор Сервера ](./lore/_index.md)\- справочник мира.
 - [Как начать играть](./how-to-start.md) - процедура получения Whitelist.
-- Для информации по фракциям [Корпорации](./../corpo/_index.md), [Банды](./../gang/_index.md), [Пустоши](./../badlands/_index.md), [Гос. Фракции](./../goverment/_index.md), [Сторонние организации](./../private-org/_index.md) и [Соло](./../solo/_index.md).
+- Для информации по фракциям [Корпорации](./../factions/corpo-2/_index.md), [Банды](./../factions/gang/_index.md), [Пустоши](./../factions/badlands/_index.md), [Гос. Фракции](./../factions/goverment/_index.md), [Сторонние организации](./../factions/private-org/_index.md) и [Соло](./../solo/_index.md).
 
 
 

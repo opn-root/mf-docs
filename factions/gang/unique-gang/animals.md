@@ -27,7 +27,7 @@ Animals - банда, где нет места слабости, жалости 
 
 ![](./animals-2.webp){width=956px height=307px scale=956px}
 
-[image:./animals-3.webp::::320px::1024px:1024px:left]
+[image:./animals-3.webp:::0:320px::1024px:1024px:left]
 
 #### Назначение
 

@@ -2,8 +2,7 @@
 title: NCMC
 order: 0.5
 aliases:
-  - path: private-org/navigation-org/ncmc
-    moved: "2026-09-09T23:58:00Z"
+  - { path: private-org/navigation-org/ncmc, moved: "2026-09-09T23:58:00Z" }
 ---
 
 ### Night City Medical Center  - крупнейшее медицинское учреждение, специализирующийся на экстренной хирургии, восстановительной медицине и установке имплантов.
