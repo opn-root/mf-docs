@@ -1,5 +1,6 @@
 ---
 title: Wraiths
+description: (не активна)
 order: 0.1
 aliases:
   - { path: badlands/wraiths, moved: "2026-11-24T00:19:52Z" }
