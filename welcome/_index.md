@@ -2,13 +2,12 @@
 title: Приветствуем в Night City
 order: 2
 aliases:
-  - path: privetstvuem-v-night-city
-    moved: "2026-08-27T14:44:53Z"
+  - { path: privetstvuem-v-night-city, moved: "2026-08-27T14:44:53Z" }
 ---
 
 [image:./privetstvuem-v-night-city.jpeg::На сервере MainFrame:0,19.588875453446192,99.985121261717,69.0447400241838:1313px::1919px:1079px]
 
-### [highlight:red]**Umbrella RP | MainFrame**[/highlight] - авторский некоммерческий RP‑проект в сеттинге **CyberPunk2077**, а так же **Cyberpunk RED** за авторством R. Talsorian Games созданный командой энтузиастов, с адаптацией для комфортного RolePlay - процесса, сохраняющими атмосферу оригинала.
+### [highlight:red]**Umbrella RP | MainFrame**[/highlight] - авторский некоммерческий RP‑проект в сеттинге **CyberPunk2077**, а так же **Cyberpunk RED** за авторством R. Talsorian Games созданный командой энтузиастов, с адаптацией для комфортного RolePlay - процесса, сохраняющий атмосферу оригинала.
 
 
 
